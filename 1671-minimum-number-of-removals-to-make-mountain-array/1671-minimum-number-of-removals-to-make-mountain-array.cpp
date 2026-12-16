@@ -2,7 +2,6 @@ class Solution {
 public:
     int minimumMountainRemovals(vector<int>& nums) {
         int n = nums.size();
-
         vector<int> lis(n, 1);
         vector<int> lds(n, 1);
         for (int i = 0; i < n; i++) {
@@ -25,7 +24,6 @@ public:
                 maxi = max(maxi, lis[i] + lds[i] - 1);
             }
         }
-
         return n - maxi;
     }
 };
