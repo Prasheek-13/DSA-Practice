@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Prasheek-13/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Prasheek-13/DSA-Practice/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Prasheek-13/DSA-Practice/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Prasheek-13/DSA-Practice/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/Prasheek-13/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/Prasheek-13/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Prasheek-13/DSA-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Prasheek-13/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Prasheek-13/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Prasheek-13/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Prasheek-13/DSA-Practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Recursion
@@ -490,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Prasheek-13/DSA-Practice/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Knapsack Problem
 |  |
@@ -534,4 +538,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Prasheek-13/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
