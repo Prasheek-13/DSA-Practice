@@ -1,9 +1,11 @@
 class Solution {
 public:
-    void reverseString(vector<char>& s) {
-        int st = 0, end = s.size() - 1;
-        while (st < end) {
-            swap(s[st++], s[end--]);
+    void helper(vector<char>& s, int st, int end) {
+        if (st >= end) {
+            return;
         }
+        swap(s[st], s[end]);
+        helper(s, st + 1, end - 1);
     }
+    void reverseString(vector<char>& s) { return helper(s, 0, s.size() - 1); }
 };
