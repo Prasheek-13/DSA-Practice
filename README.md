@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Prasheek-13/DSA-Practice/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Prasheek-13/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/Prasheek-13/DSA-Practice/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Prasheek-13/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/Prasheek-13/DSA-Practice/tree/master/0231-power-of-two) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Prasheek-13/DSA-Practice/tree/master/0779-k-th-symbol-in-grammar) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Prasheek-13/DSA-Practice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Binary Search Tree
@@ -500,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Prasheek-13/DSA-Practice/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/Prasheek-13/DSA-Practice/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Prasheek-13/DSA-Practice/tree/master/0779-k-th-symbol-in-grammar) |
 ## Memoization
