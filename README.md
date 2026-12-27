@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Prasheek-13/DSA-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/Prasheek-13/DSA-Practice/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Prasheek-13/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Prasheek-13/DSA-Practice/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0507-perfect-number) |
@@ -494,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Prasheek-13/DSA-Practice/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/Prasheek-13/DSA-Practice/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
